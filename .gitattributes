@@ -1,0 +1,22 @@
+# Git stores text files with LF and converts them on checkout.
+* text=auto
+
+# Visual Studio and Windows script files keep CRLF in the working copy.
+*.sln             text eol=crlf
+*.vcxproj         text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.props           text eol=crlf
+*.bat             text eol=crlf
+*.cmd             text eol=crlf
+
+# Shell scripts need LF.
+*.sh              text eol=lf
+
+# Binary files
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary

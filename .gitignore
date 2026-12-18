@@ -1,0 +1,43 @@
+# Build output of the CMake presets
+build/
+out/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+.idea/
+*.suo
+
+# Build output
+cmake-build-*/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ROS 2 workspace
+install/
+log/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local settings and keys
+.env
+*.pfx
+*.snk
+*.pem
